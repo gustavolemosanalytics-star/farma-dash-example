@@ -12,12 +12,14 @@ import {
     Settings,
     ChevronLeft,
     ChevronRight,
-    PillIcon
+    PillIcon,
+    TrendingUp
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const menuItems = [
     { icon: LayoutDashboard, label: "Visão Geral", href: "/overview" },
+    { icon: TrendingUp, label: "Predições", href: "/predictions" },
     { icon: BarChart3, label: "Meta Ads", href: "/meta-ads" },
     { icon: Target, label: "Google Ads", href: "/google-ads" },
     { icon: ImageIcon, label: "Criativos", href: "/creatives" },
